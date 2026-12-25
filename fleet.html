@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Fleet · SailAway Rentals</title><meta name="description" content="18 yachts and boats for charter across Bangladesh — search, filter by type, port, capacity and budget, and compare side by side.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="fleet"><div id="chrome-head"></div>
+
+<section class="pagehead"><div class="wrap"><span class="kicker2" style="color:#ffc98a">The fleet</span>
+<h1>18 boats, eight ports, one perfect day on the water</h1>
+<p>Search by name or occasion, filter by type and departure port, set your guest count and sunset budget — then compare up to three boats side by side.</p></div></section>
+<section class="block"><div class="wrap">
+<div class="filters">
+<div><label class="f" for="fSearch">Search boats</label><input id="fSearch" type="search" autocomplete="off"></div>
+<div><label class="f" for="fType">Boat type</label><select id="fType"></select></div>
+<div><label class="f" for="fPort">Departure port</label><select id="fPort"></select></div>
+<div><label class="f" for="fSort">Sort by</label><select id="fSort">
+<option value="featured">Featured</option><option value="priceAsc">Sunset price: low to high</option>
+<option value="priceDesc">Sunset price: high to low</option><option value="rating">Highest rated</option>
+<option value="capacity">Guest capacity</option><option value="length">Boat length</option></select></div>
+<div><label class="f" for="fCap">Capacity · <span class="rangeval" id="capVal">2+ guests</span></label><input type="range" id="fCap" min="2" max="30" value="2"></div>
+<div><label class="f" for="fPrice">Sunset budget · <span class="rangeval" id="priceVal"></span></label><input type="range" id="fPrice" min="5000" step="1000"></div>
+</div>
+<div class="toolbar"><b id="fleetCount"></b><span class="hint">Tick "Compare this boat" on up to three cards to see them side by side.</span></div>
+<div class="grid" id="fleetGrid"></div>
+</div></section>
+<div id="chrome-foot"></div><script src="app.js"></script></body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · SailAway Rentals</title><meta name="description" content="Contact the SailAway Rentals charter desk — phone, email, jetty offices and a message form.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="contact"><div id="chrome-head"></div>
+
+<section class="pagehead"><div class="wrap"><span class="kicker2" style="color:#ffc98a">Contact</span>
+<h1>Talk to the charter desk</h1><p>Weddings, corporate days, Sundarbans expeditions or a quiet sunset for two — tell us the plan and we will match the boat.</p></div></section>
+<section class="block"><div class="wrap"><div class="split" style="align-items:start">
+<div>
+<div class="feat" style="grid-template-columns:1fr">
+<div class="f"><div class="ic">📞</div><h3 class="serif">Call or WhatsApp</h3><p style="color:var(--muted)"><a href="tel:+8801700000000">+880 1700-000000</a> — every day, 7 AM to 10 PM. For same-week charters, calling is fastest.</p></div>
+<div class="f"><div class="ic">✉️</div><h3 class="serif">Email</h3><p style="color:var(--muted)"><a href="mailto:ahoy@sailawayrentals.com.bd">ahoy@sailawayrentals.com.bd</a> — we reply within one working day.</p></div>
+<div class="f"><div class="ic">📍</div><h3 class="serif">Head office &amp; jetty desks</h3><p style="color:var(--muted)">Kolatoli Jetty, Marine Drive, Cox's Bazar. Jetty desks also at Saint Martin West Beach, Kuakata, Mongla Port, Barisal Launch Ghat, Rangamati Boat Ghat, Patenga and Teknaf.</p></div>
+</div>
+<img src="images/marina-aerial.jpg" alt="Boats moored at the marina" style="border-radius:20px;height:260px;width:100%;object-fit:cover;margin-top:22px">
+</div>
+<div class="panel"><h3>Send a message</h3>
+<form id="contactForm" novalidate>
+<div class="field"><label class="f" for="ctName">Your name</label><input id="ctName" autocomplete="name"><p class="err" id="eCtName"></p></div>
+<div class="field"><label class="f" for="ctEmail">Email address</label><input type="email" id="ctEmail" autocomplete="email"><p class="err" id="eCtEmail"></p></div>
+<div class="field"><label class="f" for="ctSubject">Topic</label><select id="ctSubject">
+<option>Booking a charter</option><option>Wedding or celebration</option><option>Corporate event</option>
+<option>Sundarbans expedition</option><option>Existing booking</option><option>Something else</option></select></div>
+<div class="field"><label class="f" for="ctMsg">Message</label><textarea id="ctMsg" rows="6"></textarea><p class="err" id="eCtMsg"></p></div>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Send message ⚓</button></form>
+<p class="hint" style="margin-top:14px;text-align:center">Prefer to just book? <a href="booking.html">The booking form</a> takes about two minutes.</p>
+</div></div></div></section>
+<div id="chrome-foot"></div><script src="app.js"></script></body></html>

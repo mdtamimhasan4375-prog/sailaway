@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itineraries · SailAway Rentals</title><meta name="description" content="Eight signature charter routes: Moheshkhali, Saint Martin coral, Sundarbans expedition, Kaptai Lake, Kuakata, Barisal canals, Patenga harbour and the Naf River.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="itineraries"><div id="chrome-head"></div>
+
+<section class="pagehead"><div class="wrap"><span class="kicker2" style="color:#ffc98a">Signature routes</span>
+<h1>Itineraries for every coast and river</h1>
+<p>Each route lists its stops, timings and starting price. Pick a route and we will match it with the right boat from that port — or plan your own with the trip planner below.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid" id="itinGrid"></div></div></section>
+<section class="block" style="padding-top:0"><div class="wrap"><div class="planner"><span class="kicker2" style="color:#ffc98a">Trip planner</span>
+<h2 class="serif" style="font-size:clamp(26px,4vw,38px);margin-top:8px">Tell us the occasion — we will match the boat</h2>
+<form id="plannerForm"><div class="filters" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
+<div><label class="f" for="planGuests">Guests</label><input type="number" id="planGuests" value="8" min="1" max="30"></div>
+<div><label class="f" for="planOccasion">Occasion</label><select id="planOccasion"><option value="">Any occasion</option><option>Family</option><option>Honeymoon</option><option>Birthday</option><option>Wedding</option><option>Corporate</option><option>Fishing</option><option>Adventure</option><option>Luxury</option></select></div>
+<div><label class="f" for="planPort">Departure port</label><select id="planPort"></select></div>
+<div><label class="f" for="planBudget">Sunset budget up to (৳)</label><input type="number" id="planBudget" value="40000" min="0" step="1000"></div>
+<div style="align-self:end"><button class="btn" type="submit" style="width:100%;justify-content:center">Find my boat ⚓</button></div>
+</div></form><div id="planResults"></div></div></div></section>
+<div id="chrome-foot"></div><script src="app.js"></script></body></html>

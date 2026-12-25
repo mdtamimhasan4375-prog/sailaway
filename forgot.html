@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reset Password · SailAway Rentals</title><meta name="description" content="Reset your SailAway Rentals account password with a 6-digit code.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="forgot"><div id="chrome-head"></div>
+
+<section class="block"><div class="wrap"><div class="panel formcard">
+<div style="text-align:center;margin-bottom:22px"><div style="font-size:44px">🧭</div>
+<h1 class="serif" style="font-size:32px;margin-top:8px">Reset your password</h1>
+<p class="hint" id="fgHint">Enter your account email and we will send a 6-digit reset code.</p></div>
+<form id="forgotForm" novalidate>
+<div class="field"><label class="f" for="fgEmail">Email address</label><input type="email" id="fgEmail" autocomplete="email" required></div>
+<div id="fgStage2" style="display:none">
+<div class="field"><label class="f" for="fgCode">6-digit reset code</label><input id="fgCode" inputmode="numeric" maxlength="6"></div>
+<div class="field"><label class="f" for="fgPw">New password</label><input type="password" id="fgPw" autocomplete="new-password"><p class="hint">At least 8 characters.</p></div>
+<div class="field"><label class="f" for="fgPw2">Confirm new password</label><input type="password" id="fgPw2" autocomplete="new-password"></div></div>
+<p class="err" id="eForgot"></p>
+<button class="btn" type="submit" id="fgBtn" style="width:100%;justify-content:center;margin-top:8px">Send reset code</button></form>
+<p style="text-align:center;margin-top:18px" class="hint">Remembered it? <a href="login.html">Back to log in</a></p>
+</div></div></section>
+<div id="chrome-foot"></div><script src="app.js"></script></body></html>
